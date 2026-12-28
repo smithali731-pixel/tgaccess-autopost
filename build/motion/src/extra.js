@@ -19,3 +19,17 @@ Object.assign(V,{
  'o-longer':O('teal','light','Keep members|*longer*','calendar-plus','Extend with<br>one tap',0,'Easy renewals for<br>your subscribers'),
  'o-promote':O('pink','night','Let others|*promote you*','handshake','You approve<br>every payout',1,'Your own promoter program,<br>on paid packages'),
  'o-links':O('yel','navy','Your bot is also|*a billboard*','link','Your links,<br>seen first',0,'Put your links in front<br>of every visitor')});
+
+/* 21, extra reel for 28 Dec: the digital store */
+V.store=()=>{
+ const a=scene(0,3.3,'cor');head(a,'Your bot can|*open a shop*',{y:270,size:120,t:.05});
+ const aw=['#FF5C9E','#fff','#FF5C9E','#fff','#FF5C9E','#fff'].map((c,i)=>`<path d="M${20+i*110} 60 H${130+i*110} V150 a55 46 0 0 1 -110 0Z" fill="${c}"/>`).join('');
+ const sh=at(a,svg('0 0 700 620',`<rect x="50" y="110" width="600" height="490" rx="26" fill="#3b2a8f"/><rect x="90" y="230" width="520" height="250" rx="22" fill="#9be7ff"/><rect x="30" y="480" width="640" height="120" rx="26" fill="#FFD34D"/><rect x="30" y="480" width="640" height="26" rx="13" fill="#fff" opacity=".45"/><g class="aw">${aw}<rect x="10" y="30" width="680" height="44" rx="22" fill="#5B5CF6"/></g>`),540,1180,820,726,4);
+ tl.fromTo(sh,{scale:.7},{scale:1,duration:.6,ease:'back.out(2)'},0);tl.fromTo(sh.querySelector('.aw'),{scaleY:0,svgOrigin:'350 40'},{scaleY:1,duration:.6,ease:'back.out(2.4)'},.5);sfx(.55,'boing');
+ const b=bot(a,540,1190,400,.9,{fy:500,z:3});sh.style.zIndex=2;b.mouth(SMILE,1);b.wave(1.4,6);
+ const ct=at(a,svg('0 0 700 130','<rect x="30" y="0" width="640" height="120" rx="26" fill="#FFD34D"/><rect x="30" y="0" width="640" height="26" rx="13" fill="#fff" opacity=".5"/><text x="350" y="84" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="56" fill="#17104F">OPEN 24/7</text>'),540,1508,820,152,9);pop(ct,.75,{r:0});burst(1.6,540,1000,80,1.1);
+ const s=scene(3.3,7,'light','bars');head(s,'Sell *digital files*',{y:240,size:108});
+ [['book-open','E-books',C.blue],['layout-template','Templates',C.pink],['music','Audio',C.org],['image','Photo packs',C.pur],['file-spreadsheet','Spreadsheets',C.grn],['package','Bundles',C.teal]].forEach(([i,t,c],k)=>{const e=at(s,card(`<div style="width:170px;height:170px;border-radius:50px;background:${c};display:flex;align-items:center;justify-content:center">${ic(i,100,'#fff')}</div><span style="font-size:46px">${t}</span>`),k%2?775:305,600+Math.floor(k/2)*345,420,310);fly(e,3.65+k*.33,k%2?900:-900,0,{r:k%2?20:-20});sfx(3.95+k*.33,'pop');flo(e,8,1.6,k)});
+ const p=scene(7,10.4,'teal','circle',540,1000);head(p,'Paid.|*Delivered in the chat.*',{y:230,size:96});
+ const ph=at(p,phone(msg('Templates · $15',1)+msg('✅ Payment confirmed')+msg('Your download is ready')+btn('Get the file')),540,1090,680,1060,5);fly(ph,7.15,0,1300,{d:.6});msgs(ph,[7.6,8.1,8.6,8.95]);tap(p,540,1175,9.4);burst(9.55,540,1100,110,1.2);
+ end(10.5,'The digital store comes with<br>every paid package','cor')};

@@ -777,12 +777,17 @@
   "caption": "Meet TG Access.\n\nYou connect the bot you already own, set your plans, and it takes care of subscriptions, renewals and access for your Telegram channel. Every payment goes straight to your own account.\n\nStart free at tgaccess.net\n\n#TGAccess #Telegram #TelegramBot #PaidChannel #Subscriptions #CreatorEconomy"
  },
  {
+  "id": "2026-12-28-m2-store",
+  "at": "2026-12-28T18:24:00+01:00",
+  "type": "reel",
+  "media": "m2-00-store.mp4",
+  "thumb_ms": 2300,
+  "caption": "Your bot can run a small shop too.\n\nSell e-books, templates, audio or photo packs. The buyer pays, and the file is delivered right in the chat. The digital store comes with every paid package.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #DigitalProducts"
+ },
+ {
   "id": "2026-12-29-m2-meet",
   "at": "2026-12-29T19:07:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-01-meet.mp4",
   "thumb_ms": 2200,
   "caption": "Say hello to the bot that looks after your paid channel.\n\nIt stays your bot, your channel and your money. TG Access handles the subscriptions behind it.\n\nStart free at tgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Subscriptions"
@@ -791,9 +796,6 @@
   "id": "2026-12-30-m2-o-autopilot",
   "at": "2026-12-30T20:13:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-02-o-autopilot.mp4",
   "thumb_ms": 2000,
   "caption": "The full TG Access tour, in under a minute.\n\nPlans, payments, access and renewals, all through your own bot.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #CreatorTools"
@@ -802,9 +804,6 @@
   "id": "2026-12-31-m2-byhand",
   "at": "2026-12-31T19:38:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-03-byhand.mp4",
   "thumb_ms": 3700,
   "caption": "\"Did you get my payment?\" \"Where is my link?\" \"Am I still active?\"\n\nIf your inbox looks like this, let your bot answer with actions instead. It adds members when payment is confirmed, reminds them before the end and removes them when it expires.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #CommunityManager"
@@ -813,9 +812,6 @@
   "id": "2027-01-01-m2-steps",
   "at": "2027-01-01T20:41:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-04-steps.mp4",
   "thumb_ms": 9600,
   "caption": "New year, new setup. Four steps:\n\n1. Connect your bot\n2. Add your plans\n3. Choose your payment methods\n4. Share your link\n\nEvery new account gets a quick review from our team before the bot goes live.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #OnlineBusiness"
@@ -824,9 +820,6 @@
   "id": "2027-01-02-m2-o-sync",
   "at": "2027-01-02T19:22:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-05-o-sync.mp4",
   "thumb_ms": 2000,
   "caption": "Sam edits a plan on the website, and the bot already knows.\n\nIt works the other way round too. One setup, two places to manage it.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #CreatorTools"
@@ -835,9 +828,6 @@
   "id": "2027-01-03-m2-pay4",
   "at": "2027-01-03T21:04:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-06-pay4.mp4",
   "thumb_ms": 1800,
   "caption": "Card, PayPal, Telegram Stars or USDT: which one do your members ask for most?\n\nSwitch on the ones you want and leave the rest off.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #OnlinePayments"
@@ -846,9 +836,6 @@
   "id": "2027-01-04-m2-moment",
   "at": "2027-01-04T20:27:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-07-moment.mp4",
   "thumb_ms": 3700,
   "caption": "It's 3 AM, someone just subscribed, and you're asleep.\n\nCard, PayPal and Stars payments are confirmed automatically, so the private invite link goes out right away. USDT and manual transfers wait for your approval.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Automation"
@@ -856,21 +843,17 @@
  {
   "id": "2027-01-05-m2-o-setup",
   "at": "2027-01-05T19:53:00+01:00",
-  "type": "reel",
-  "platforms": [
-   "ig"
-  ],
+  "type": "video",
   "media": "m2-08-o-setup.mp4",
   "thumb_ms": 2000,
-  "caption": "Save this one: the complete setup guide, start to finish.\n\nCreate the bot, connect it, add your channel, create a plan and test it as a subscriber.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Tutorial"
+  "caption": "Save this one: the complete setup guide, start to finish.\n\nCreate the bot, connect it, add your channel, create a plan and test it as a subscriber.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Tutorial",
+  "media_fb": "m2-08-o-setup.mp4",
+  "title": "TG Access setup guide, start to finish"
  },
  {
   "id": "2027-01-06-m2-free",
   "at": "2027-01-06T21:17:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-09-free.mp4",
   "thumb_ms": 3500,
   "caption": "What does the Free package include?\n\n$0 a month\n5% commission when you sell\nUnlimited plans\nAll 4 payment methods\n1 channel, up to 70 subscribers\n\nCurrent details at tgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #SmallBusiness"
@@ -879,9 +862,6 @@
   "id": "2027-01-07-m2-expire",
   "at": "2027-01-07T19:44:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-10-expire.mp4",
   "thumb_ms": 3000,
   "caption": "What happens when a subscription runs out?\n\nThe member is removed from the channel, but never banned. The moment they renew, they can come right back.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Membership"
@@ -890,9 +870,6 @@
   "id": "2027-01-08-m2-o-everyone",
   "at": "2027-01-08T20:58:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-11-o-everyone.mp4",
   "thumb_ms": 2000,
   "caption": "Someone pressed Start but didn't subscribe. They can still hear from you.\n\nHere's how to write to your bot's audience, with a photo and a button. Included in the paid packages.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Marketing"
@@ -901,9 +878,6 @@
   "id": "2027-01-09-m2-sleep",
   "at": "2027-01-09T21:31:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-12-sleep.mp4",
   "thumb_ms": 9000,
   "caption": "Night shift: covered.\n\nPayments, invite links, reminders and removals keep running while you rest.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Automation"
@@ -912,9 +886,6 @@
   "id": "2027-01-10-m2-discount",
   "at": "2027-01-10T19:16:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-13-discount.mp4",
   "thumb_ms": 2600,
   "caption": "Planning a weekend sale for your channel?\n\nType a code, pick the discount, set when it ends. It works at checkout inside your bot. Included in the paid packages.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Promotion"
@@ -923,9 +894,6 @@
   "id": "2027-01-11-m2-o-anywhere",
   "at": "2027-01-11T20:33:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-14-o-anywhere.mp4",
   "thumb_ms": 2000,
   "caption": "Laptop or phone? You don't have to pick.\n\nThe web dashboard and the panel inside your bot run on the same data.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #CreatorTools"
@@ -934,9 +902,6 @@
   "id": "2027-01-12-m2-direct",
   "at": "2027-01-12T21:09:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-15-direct.mp4",
   "thumb_ms": 2200,
   "caption": "Follow the money: from your subscriber, straight to your own account.\n\nYou connect your own payment accounts. Subscriber payments never pass through us.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #OnlinePayments"
@@ -945,9 +910,6 @@
   "id": "2027-01-13-m2-gift",
   "at": "2027-01-13T19:29:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-16-gift.mp4",
   "thumb_ms": 4400,
   "caption": "A birthday present that takes one minute: a subscription.\n\nA member buys it in your bot, gets a code and passes it on. Included in the paid packages.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #GiftIdeas"
@@ -956,9 +918,6 @@
   "id": "2027-01-14-m2-o-winback",
   "at": "2027-01-14T20:07:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-17-o-winback.mp4",
   "thumb_ms": 2000,
   "caption": "A member didn't renew. That's not always goodbye.\n\nDiscount codes come with the paid packages, and win-back offers start with Professional.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Retention"
@@ -967,9 +926,6 @@
   "id": "2027-01-15-m2-stats",
   "at": "2027-01-15T21:23:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-18-stats.mp4",
   "thumb_ms": 9500,
   "caption": "Subscribers, revenue, active members: see them at a glance.\n\nThe same numbers in your bot and on the web dashboard. (The video uses demo data.)\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Analytics"
@@ -978,9 +934,6 @@
   "id": "2027-01-16-m2-refer",
   "at": "2027-01-16T19:58:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-19-refer.mp4",
   "thumb_ms": 6900,
   "caption": "One happy member can bring the next one.\n\nEach member gets a personal invite link, and you decide what the reward is. Included in the paid packages.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Referral"
@@ -989,9 +942,6 @@
   "id": "2027-01-17-m2-o-payments",
   "at": "2027-01-17T20:46:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-20-o-payments.mp4",
   "thumb_ms": 2000,
   "caption": "How each payment method works, one by one.\n\nCards, PayPal and Stars confirm on their own. USDT waits for your tap.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #OnlinePayments"
@@ -1000,9 +950,6 @@
   "id": "2027-01-18-m2-vip",
   "at": "2027-01-18T19:12:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-21-vip.mp4",
   "thumb_ms": 7600,
   "caption": "3 renewals. 6 renewals. 10 renewals.\n\nEvery step up the VIP ladder gives loyal members a better price, applied at checkout. Included in every package.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Loyalty"
@@ -1011,9 +958,6 @@
   "id": "2027-01-19-m2-nocode",
   "at": "2027-01-19T21:37:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-22-nocode.mp4",
   "thumb_ms": 2000,
   "caption": "Things you can cross off the list: a server, code, an install.\n\nWhat you do need is a bot and a channel. We run the technical side.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #NoCode"
@@ -1022,9 +966,6 @@
   "id": "2027-01-20-m2-o-longer",
   "at": "2027-01-20T20:19:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-23-o-longer.mp4",
   "thumb_ms": 2000,
   "caption": "\"Can I add another month?\" Yes, in one tap.\n\nSee how extending a subscription works, for your members and for you.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Membership"
@@ -1033,9 +974,6 @@
   "id": "2027-01-21-m2-broadcast",
   "at": "2027-01-21T19:47:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-24-broadcast.mp4",
   "thumb_ms": 5400,
   "caption": "One announcement, and every member has it.\n\nOr write only to the ones whose subscription ends soon. Included in the paid packages.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #CommunityManager"
@@ -1044,9 +982,6 @@
   "id": "2027-01-22-m2-code",
   "at": "2027-01-22T21:13:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-25-code.mp4",
   "thumb_ms": 3000,
   "caption": "A giveaway, a thank-you, a free month.\n\nCreate an access code, choose how long it lasts and how many people can use it.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Giveaway"
@@ -1055,9 +990,6 @@
   "id": "2027-01-23-m2-o-promote",
   "at": "2027-01-23T20:52:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-26-o-promote.mp4",
   "thumb_ms": 2000,
   "caption": "Let other people promote your channel, on your terms.\n\nThey get a personal link, you set the commission, and you approve every payout. Included in the paid packages.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #AffiliateMarketing"
@@ -1066,9 +998,6 @@
   "id": "2027-01-24-m2-panel",
   "at": "2027-01-24T19:33:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-27-panel.mp4",
   "thumb_ms": 2200,
   "caption": "Type /admin in your bot and the whole control panel opens.\n\nPlans, payments, members, codes, stats and support. Only you can see it.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #CreatorTools"
@@ -1077,9 +1006,6 @@
   "id": "2027-01-25-m2-plans",
   "at": "2027-01-25T20:38:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-28-plans.mp4",
   "thumb_ms": 2200,
   "caption": "A week? A month? A whole year? You decide, and you set the price.\n\nA new price applies to new purchases only. (The prices in the video are examples.)\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Subscriptions"
@@ -1088,9 +1014,6 @@
   "id": "2027-01-26-m2-o-links",
   "at": "2027-01-26T21:27:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-29-o-links.mp4",
   "thumb_ms": 2000,
   "caption": "Everyone who opens your bot sees its welcome message.\n\nAdd your website, your social pages or a partner link, and see how many people tap each one.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Marketing"
@@ -1099,9 +1022,6 @@
   "id": "2027-01-27-m2-remind",
   "at": "2027-01-27T19:52:00+01:00",
   "type": "reel",
-  "platforms": [
-   "ig"
-  ],
   "media": "m2-30-remind.mp4",
   "thumb_ms": 2200,
   "caption": "\"I forgot to renew\" has a simple fix.\n\nYour bot reminds each member 3 days before the end, and once more the day before.\n\ntgaccess.net\n\n#Telegram #TelegramBot #TelegramChannel #Retention"

@@ -1,5 +1,5 @@
-"""Second month: 30 reels for Instagram only, one a day, 29 Dec 2026 to 27 Jan 2027.
-20 new motion graphics, and every third day one of the older tutorials in a new animated edit.
+"""Second month: 31 reels for Instagram and Facebook, one a day, 28 Dec 2026 to 27 Jan 2027.
+21 new motion graphics, and every third day one of the older tutorials in a new animated edit.
 Appends to ../schedule.json. Safe to run again: it replaces its own items.
 
 Rules kept on purpose (Meta, December 2026): five hashtags at most, one reel a day, only our own
@@ -10,9 +10,10 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
-START = date(2026, 12, 29)
+START = date(2026, 12, 28)
 A = "#Telegram #TelegramBot #TelegramChannel"
 PLAN = [  # media name, Stockholm time, caption
+ ("store", "18:24", "Your bot can run a small shop too.\n\nSell e-books, templates, audio or photo packs. The buyer pays, and the file is delivered right in the chat. The digital store comes with every paid package.\n\ntgaccess.net\n\n" + A + " #DigitalProducts"),
  ("meet", "19:07", "Say hello to the bot that looks after your paid channel.\n\nIt stays your bot, your channel and your money. TG Access handles the subscriptions behind it.\n\nStart free at tgaccess.net\n\n" + A + " #Subscriptions"),
  ("o-autopilot", "20:13", "The full TG Access tour, in under a minute.\n\nPlans, payments, access and renewals, all through your own bot.\n\ntgaccess.net\n\n" + A + " #CreatorTools"),
  ("byhand", "19:38", "\"Did you get my payment?\" \"Where is my link?\" \"Am I still active?\"\n\nIf your inbox looks like this, let your bot answer with actions instead. It adds members when payment is confirmed, reminds them before the end and removes them when it expires.\n\ntgaccess.net\n\n" + A + " #CommunityManager"),
@@ -44,7 +45,7 @@ PLAN = [  # media name, Stockholm time, caption
  ("o-links", "21:27", "Everyone who opens your bot sees its welcome message.\n\nAdd your website, your social pages or a partner link, and see how many people tap each one.\n\ntgaccess.net\n\n" + A + " #Marketing"),
  ("remind", "19:52", "\"I forgot to renew\" has a simple fix.\n\nYour bot reminds each member 3 days before the end, and once more the day before.\n\ntgaccess.net\n\n" + A + " #Retention"),
 ]
-assert len(PLAN) == 30 and len({p[0] for p in PLAN}) == 30 and all(p[2].count("#") <= 5 for p in PLAN)
+assert len(PLAN) == 31 and len({p[0] for p in PLAN}) == 31 and all(p[2].count("#") <= 5 for p in PLAN)
 
 
 def main():
@@ -52,14 +53,16 @@ def main():
     items = [x for x in json.loads(path.read_text(encoding="utf-8")) if "-m2-" not in x["id"]]
     for i, (name, hhmm, cap) in enumerate(PLAN):
         day = (START + timedelta(days=i)).isoformat()
-        items.append({"id": f"{day}-m2-{name}", "at": f"{day}T{hhmm}:00+01:00", "type": "reel", "platforms": ["ig"],
-                      "media": f"m2-{i + 1:02d}-{name}.mp4", "thumb_ms": 2000 if name.startswith("o-") else THUMB.get(name, 2200),
+        items.append({"id": f"{day}-m2-{name}", "at": f"{day}T{hhmm}:00+01:00", "type": "reel",
+                      "media": f"m2-{i:02d}-{name}.mp4", "thumb_ms": 2000 if name.startswith("o-") else THUMB.get(name, 2200),
                       "caption": cap})
+        if name == "o-setup":  # 144 s: Facebook's reels endpoint stops at 90 s, so there it goes up as a page video
+            items[-1].update(type="video", media_fb=items[-1]["media"], title="TG Access setup guide, start to finish")
     path.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(len(items), "items in schedule.json")
 
 
-THUMB = {"steps": 9600, "free": 3500, "moment": 3700, "byhand": 3700, "pay4": 1800, "nocode": 2000, "code": 3000, "discount": 2600, "vip": 7600,
+THUMB = {"store": 2300, "steps": 9600, "free": 3500, "moment": 3700, "byhand": 3700, "pay4": 1800, "nocode": 2000, "code": 3000, "discount": 2600, "vip": 7600,
          "stats": 9500, "sleep": 9000, "refer": 6900, "broadcast": 5400, "expire": 3000, "gift": 4400}
 if __name__ == "__main__":
     main()

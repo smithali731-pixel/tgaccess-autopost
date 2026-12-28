@@ -7,8 +7,8 @@ import publish
 
 def test_schedule_is_complete_and_times_never_repeat():
     s = json.loads(publish.SCHEDULE.read_text())
-    assert len(s) == 137 and len({x["id"] for x in s}) == 137
-    assert len({x["at"][11:16] for x in s}) == 137
+    assert len(s) == 138 and len({x["id"] for x in s}) == 138
+    assert len({x["at"][11:16] for x in s}) == 138
     for x in s:
         assert (publish.ROOT / "media" / x["media"]).exists()
         if x["type"] == "video":
@@ -16,15 +16,16 @@ def test_schedule_is_complete_and_times_never_repeat():
         assert x["type"] == "story" or len(x["caption"]) <= 2200
 
 
-def test_second_month_is_one_reel_a_day_for_instagram_only():
+def test_second_month_is_one_reel_a_day_on_both_accounts():
     m = [x for x in json.loads(publish.SCHEDULE.read_text()) if "-m2-" in x["id"]]
     days = [datetime.fromisoformat(x["at"]).date() for x in m]
-    assert len(m) == 30 and all(b - a == timedelta(days=1) for a, b in zip(days, days[1:]))
-    assert all(x["type"] == "reel" and x["platforms"] == ["ig"] for x in m)
+    assert len(m) == 31 and all(b - a == timedelta(days=1) for a, b in zip(days, days[1:]))
+    assert all("platforms" not in x for x in m)
+    assert [x["id"][14:] for x in m if x["type"] != "reel"] == ["o-setup"]   # over 90 s
     assert all(x["caption"].count("#") <= 5 for x in m)
     old = [i for i, x in enumerate(m) if "-m2-o-" in x["id"]]
-    assert old == list(range(1, 30, 3))            # an older tutorial every third day
-    starts = [publish._snip(x["caption"]) for x in json.loads(publish.SCHEDULE.read_text()) if x["type"] == "reel"]
+    assert old == list(range(2, 31, 3))            # an older tutorial every third day
+    starts = [publish._snip(x["caption"]) for x in json.loads(publish.SCHEDULE.read_text()) if x["type"] in ("reel", "video")]
     assert len(set(starts)) == len(starts)          # the duplicate guard matches on these
 
 
