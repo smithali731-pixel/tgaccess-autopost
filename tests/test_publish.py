@@ -7,13 +7,25 @@ import publish
 
 def test_schedule_is_complete_and_times_never_repeat():
     s = json.loads(publish.SCHEDULE.read_text())
-    assert len(s) == 107 and len({x["id"] for x in s}) == 107
-    assert len({x["at"][11:16] for x in s}) == 107
+    assert len(s) == 137 and len({x["id"] for x in s}) == 137
+    assert len({x["at"][11:16] for x in s}) == 137
     for x in s:
         assert (publish.ROOT / "media" / x["media"]).exists()
         if x["type"] == "video":
             assert (publish.ROOT / "media" / x["media_fb"]).exists()
         assert x["type"] == "story" or len(x["caption"]) <= 2200
+
+
+def test_second_month_is_one_reel_a_day_for_instagram_only():
+    m = [x for x in json.loads(publish.SCHEDULE.read_text()) if "-m2-" in x["id"]]
+    days = [datetime.fromisoformat(x["at"]).date() for x in m]
+    assert len(m) == 30 and all(b - a == timedelta(days=1) for a, b in zip(days, days[1:]))
+    assert all(x["type"] == "reel" and x["platforms"] == ["ig"] for x in m)
+    assert all(x["caption"].count("#") <= 5 for x in m)
+    old = [i for i, x in enumerate(m) if "-m2-o-" in x["id"]]
+    assert old == list(range(1, 30, 3))            # an older tutorial every third day
+    starts = [publish._snip(x["caption"]) for x in json.loads(publish.SCHEDULE.read_text()) if x["type"] == "reel"]
+    assert len(set(starts)) == len(starts)          # the duplicate guard matches on these
 
 
 def run(tmp_path, monkeypatch, items, env, fail=()):
@@ -100,3 +112,21 @@ def test_caption_match_detects_a_live_instagram_post(monkeypatch):
     assert publish.already_live(it, "ig") is True
     monkeypatch.setattr(publish, "call", lambda *a, **k: {"data": [{"caption": "something else"}]})
     assert publish.already_live(it, "ig") is False
+
+
+def test_an_instagram_only_item_skips_facebook(tmp_path, monkeypatch):
+    items = [{**item("due", -timedelta(minutes=5)), "platforms": ["ig"]}, {**item("old", -timedelta(hours=13)), "platforms": ["ig"]}]
+    code, calls, st = run(tmp_path, monkeypatch, items, ALL)
+    assert code == 0 and calls == [("due", "ig")] and set(st["skipped"]) == {"old:ig"}
+
+
+def test_reel_cover_frame_is_sent_to_instagram(monkeypatch):
+    monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_TOKEN", "t")
+    monkeypatch.setattr(publish, "media_url", lambda name: "u")
+    seen = []
+    monkeypatch.setattr(publish, "call", lambda url, params=None, method="POST", headers=None: seen.append(params) or {"id": "9", "status_code": "FINISHED"})
+    publish.publish_ig({"type": "reel", "media": "m.mp4", "caption": "c", "thumb_ms": 2200})
+    assert seen[0]["thumb_offset"] == 2200
+    seen.clear()
+    publish.publish_ig({"type": "reel", "media": "m.mp4", "caption": "c"})
+    assert "thumb_offset" not in seen[0]

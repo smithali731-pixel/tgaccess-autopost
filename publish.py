@@ -76,6 +76,8 @@ def publish_ig(item):
     url, kind = media_url(item["media"]), item["type"]
     if kind in ("reel", "video"):
         p = {"media_type": "REELS", "video_url": url, "caption": item["caption"], "share_to_feed": "true"}
+        if item.get("thumb_ms") is not None:
+            p["thumb_offset"] = item["thumb_ms"]
     elif kind == "story":
         p = {"media_type": "STORIES", "image_url": url}
     else:
@@ -194,6 +196,8 @@ def main():
         if at > now:
             continue
         for plat in sorted(ready):
+            if plat not in it.get("platforms", PLATFORMS):
+                continue
             key = f"{it['id']}:{plat}"
             if key in state["done"] or key in state["skipped"]:
                 continue
